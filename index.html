@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#7b1e32" />
+  <meta name="description" content="The wedding celebration of Subham Gupta and Pooja Shaw — 24, 26 & 27 January 2027, Kolkata." />
+  <title>Subham & Pooja | A Celebration of Love</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root{--wine:#741e35;--wine2:#4c1427;--gold:#bd8a3d;--gold2:#e4c88c;--cream:#fff8ec;--ink:#3e2925;--pink:#bd5574}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--cream);color:var(--ink);font-family:'Cormorant Garamond',serif}
+    body.locked{overflow:hidden}
+    a{color:inherit} .serif{font-family:'Cinzel',serif}.script{font-family:'Great Vibes',cursive}
+    .opening{position:fixed;inset:0;z-index:20;display:grid;place-items:center;padding:24px;background:radial-gradient(circle at 50% 40%,#a64a58 0,#711d35 58%,#3c1022 100%);transition:opacity .9s ease,visibility .9s}
+    .opening:before,.opening:after{content:"";position:absolute;inset:15px;border:1px solid rgba(226,193,125,.55);pointer-events:none}
+    .opening:after{inset:23px;border:1px solid rgba(226,193,125,.22)}
+    .open-card{position:relative;max-width:520px;width:100%;text-align:center;color:#fff5df;padding:48px 28px 42px;border:1px solid rgba(231,202,145,.65);background:linear-gradient(145deg,rgba(255,255,255,.08),rgba(0,0,0,.12));box-shadow:0 25px 80px #26081480}
+    .top-mark{font-size:30px;color:var(--gold2);letter-spacing:8px}.opening .eyebrow{font:11px 'Montserrat',sans-serif;letter-spacing:4px;text-transform:uppercase;color:#f2dcae;margin:18px 0}
+    .open-names{font-size:clamp(58px,12vw,82px);line-height:.95;margin:18px 0 22px;color:#f5dca8}
+    .open-date{font:12px 'Montserrat',sans-serif;letter-spacing:3px;color:#f5e8d0}
+    .seal{width:76px;height:76px;border-radius:50%;border:1px solid #e2c17d;display:grid;place-items:center;margin:25px auto 20px;color:#f0d49a;font:24px 'Cinzel',serif;box-shadow:0 0 0 5px #e2c17d22}
+    .open-btn{border:1px solid #e7c985;background:linear-gradient(135deg,#f2dca9,#b9853c);color:#4c1427;padding:15px 30px;font:600 11px 'Montserrat',sans-serif;letter-spacing:2px;text-transform:uppercase;cursor:pointer;transition:.25s}
+    .open-btn:hover{transform:translateY(-3px);box-shadow:0 8px 25px #17050d66}
+    .open-hint{font-size:15px;color:#e9d8bd;margin-top:17px;font-style:italic}
+    .opening.gone{opacity:0;visibility:hidden;pointer-events:none}
+    .site{opacity:0;transition:opacity 1s ease}.site.visible{opacity:1}
+    .hero{min-height:96vh;position:relative;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;padding:90px 20px 80px;background:linear-gradient(#fff8e9d9,#fff4e4e8),url('assets/couple-portrait-1.jpg') center 35%/cover}
+    .hero:before{content:"";position:absolute;inset:18px;border:1px solid var(--gold);pointer-events:none}
+    .hero:after{content:"";position:absolute;inset:25px;border:1px solid #bd8a3d66;pointer-events:none}
+    .hero-inner{position:relative;z-index:1;max-width:900px}
+    .ganesh{font-size:31px;color:var(--wine);margin-bottom:12px}
+    .kicker{font:11px 'Montserrat',sans-serif;letter-spacing:4px;text-transform:uppercase;color:var(--wine);margin:12px 0}
+    .hero h1{font-size:clamp(74px,13vw,145px);font-weight:400;line-height:.82;margin:22px 0;color:var(--wine)}
+    .amp{font:38px 'Cormorant Garamond',serif;color:var(--gold);display:block;margin:12px 0}
+    .hero-sub{font-size:25px;letter-spacing:1px;margin:20px 0;color:#55372e}
+    .ornament{display:flex;align-items:center;gap:14px;justify-content:center;color:var(--gold);margin:25px auto}
+    .ornament:before,.ornament:after{content:"";height:1px;width:90px;background:linear-gradient(90deg,transparent,var(--gold))}
+    .ornament:after{transform:scaleX(-1)}
+    .hero-date{font:12px 'Montserrat',sans-serif;letter-spacing:3px;color:var(--wine)}
+    .section{padding:90px 22px;position:relative}.section-inner{max-width:1050px;margin:auto}
+    .section-title{text-align:center;color:var(--wine);font-weight:500;font-size:clamp(38px,6vw,58px);margin:0 0 12px}
+    .section-sub{text-align:center;font:10px 'Montserrat',sans-serif;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:38px}
+    .intro{text-align:center;background:#f7ead8}
+    .intro-copy{max-width:720px;margin:0 auto;font-size:24px;line-height:1.55}
+    .couple-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:42px}
+    .person{padding:28px;border:1px solid #d6b77c;background:#fffaf2;text-align:center}
+    .person h3{font-size:38px;font-weight:500;color:var(--wine);margin:0 0 9px}
+    .person p{font-size:19px;margin:0;line-height:1.45}
+    .photo-band{display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:1100px;margin:0 auto;padding:0 22px}
+    .photo{overflow:hidden;position:relative;background:#ead8c4;border:7px solid #fff9ed;box-shadow:0 8px 28px #4d25151a}
+    .photo img{display:block;width:100%;height:490px;object-fit:cover;transition:transform .8s}
+    .photo:hover img{transform:scale(1.035)}
+    .events{background:linear-gradient(135deg,#fff8eb,#f6e8d7)}
+    .event-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .event-card{background:#fffaf2;border:1px solid #d8bd8b;padding:30px 22px;text-align:center;position:relative;min-height:250px}
+    .event-card:before{content:"✦";position:absolute;top:12px;left:50%;transform:translateX(-50%);color:var(--gold)}
+    .event-card h3{font:500 22px 'Cinzel',serif;color:var(--wine);margin:25px 0 10px}
+    .event-date{font-size:27px;color:#9a632e;margin:10px 0}
+    .event-theme{font:10px 'Montserrat',sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:#8d5260}
+    .event-card p{font-size:18px;line-height:1.4}
+    .venue{font-size:21px;line-height:1.5;margin:8px 0 20px}
+    .map-link{display:inline-block;padding:11px 17px;border:1px solid var(--gold);text-decoration:none;color:var(--wine);font:10px 'Montserrat',sans-serif;letter-spacing:1px;text-transform:uppercase;transition:.2s}
+    .map-link:hover{background:var(--wine);color:#fff}
+    .countdown-section{background:var(--wine);color:#fff5e4;text-align:center}
+    .countdown-section .section-title{color:#f6dfb1}.countdown-section .section-sub{color:#e2c17d}
+    .countdown{display:flex;justify-content:center;gap:clamp(12px,4vw,38px);margin:34px 0 10px}
+    .timebox{min-width:75px}.timebox strong{display:block;font:clamp(34px,6vw,55px) 'Cinzel',serif;color:#f4d89f;font-weight:400}
+    .timebox span{font:9px 'Montserrat',sans-serif;letter-spacing:2px;text-transform:uppercase;color:#f8e8ce}
+    .count-note{font-size:17px;color:#e8cfae}
+    .gallery{padding-top:65px;padding-bottom:95px}
+    .gallery .photo img{height:520px}
+    .closing{background:#f4e5d4;text-align:center;padding:85px 22px}
+    .closing h2{font-size:clamp(48px,8vw,76px);font-weight:400;color:var(--wine);margin:0}
+    .closing p{font-size:23px;margin:12px 0}
+    footer{background:#26151a;color:#f6ead7;padding:54px 22px 30px;text-align:center}
+    .brand-logo{max-width:260px;width:65%;height:auto;display:block;margin:0 auto 25px;mix-blend-mode:screen}
+    .footer-label{font:10px 'Montserrat',sans-serif;letter-spacing:3px;text-transform:uppercase;color:#d8b875}
+    .contact-row{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 25px;margin:22px auto 28px}
+    .contact-row a{color:#fff0d7;text-decoration:none;font-size:18px}
+    .contact-row a:hover{color:#e4c88c}
+    .whatsapp{display:inline-flex;align-items:center;gap:8px;border:1px solid #c49a56;padding:10px 16px;border-radius:30px;font:10px 'Montserrat',sans-serif;letter-spacing:1px}
+    .credit{border-top:1px solid #ffffff22;padding-top:22px;margin:28px auto 0;max-width:600px;color:#c7b6a8;font:10px 'Montserrat',sans-serif;letter-spacing:1.5px}
+    .credit strong{display:block;color:#e4c88c;font:17px 'Cinzel',serif;letter-spacing:3px;margin-top:8px}
+    .music-control{position:fixed;z-index:10;right:18px;bottom:18px;border:1px solid #d4b06d;background:#741e35;color:#fff2d7;padding:12px 16px;border-radius:30px;font:10px 'Montserrat',sans-serif;letter-spacing:1px;cursor:pointer;box-shadow:0 5px 18px #0002;display:none}
+    .music-control.show{display:block}
+    .music-control .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#d9b46b;margin-right:8px}
+    @media(max-width:720px){.section{padding:65px 18px}.couple-grid,.photo-band{grid-template-columns:1fr}.photo img{height:440px}.event-grid{grid-template-columns:1fr}.event-card{min-height:0}.hero{min-height:88vh}.hero-sub{font-size:21px}.countdown{gap:9px}.timebox{min-width:60px}.timebox span{font-size:8px;letter-spacing:1px}.gallery .photo img{height:430px}.brand-logo{max-width:220px}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+  </style>
+</head>
+<body class="locked">
+  <div class="opening" id="opening">
+    <div class="open-card">
+      <div class="top-mark">❧ ✦ ❧</div>
+      <div class="eyebrow">With the blessings of our families</div>
+      <div class="script open-names">Subham <span style="font-size:.55em">&</span><br>Pooja</div>
+      <div class="open-date">27 JANUARY 2027 · KOLKATA</div>
+      <div class="seal">S <span style="font-size:12px;color:#e2c17d">&</span> P</div>
+      <button class="open-btn" id="openInvite">✧ &nbsp; Click to Open Invitation &nbsp; ✧</button>
+      <div class="open-hint">A celebration of love, family and forever</div>
+    </div>
+  </div>
+
+  <main class="site" id="site">
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="ganesh">॥ श्री गणेशाय नमः ॥</div>
+        <div class="kicker">Together with our families</div>
+        <h1 class="script">Subham <span class="amp">&</span> Pooja</h1>
+        <div class="ornament">✦ ❧ ✦</div>
+        <p class="hero-sub">Request the pleasure of your company<br>as we begin our forever.</p>
+        <div class="hero-date">WEDDING CELEBRATION · 27 JANUARY 2027</div>
+      </div>
+    </section>
+
+    <section class="section intro">
+      <div class="section-inner">
+        <h2 class="section-title">The Families</h2>
+        <div class="section-sub">Two families · One beautiful beginning</div>
+        <p class="intro-copy">With the blessings of the Almighty and our beloved families, we invite you to join us in celebrating the union of</p>
+        <div class="couple-grid">
+          <div class="person">
+            <h3 class="script">Subham Gupta</h3>
+            <p>Son of<br><strong>Pramod Gupta</strong><br>&amp; <strong>Sangita Gupta</strong></p>
+          </div>
+          <div class="person">
+            <h3 class="script">Pooja Shaw</h3>
+            <p>Daughter of<br><strong>Rakesh Shaw</strong><br>&amp; <strong>Sangeeta Shaw</strong></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="photo-band" aria-label="The couple">
+      <div class="photo"><img src="assets/couple-portrait-1.jpg" alt="Subham and Pooja together" loading="lazy"></div>
+      <div class="photo"><img src="assets/couple-portrait-2.jpg" alt="A candid moment of Subham and Pooja" loading="lazy"></div>
+    </div>
+
+    <section class="section events">
+      <div class="section-inner">
+        <h2 class="section-title">The Celebrations</h2>
+        <div class="section-sub">Three days of traditions, colours and joy</div>
+        <div class="event-grid">
+          <article class="event-card">
+            <h3>Mehendi &amp; Sangeet</h3>
+            <div class="event-date">24 January 2027</div>
+            <div class="event-theme">Dress theme · Orange &amp; Rani Pink</div>
+            <p>An evening of music, laughter and festive celebrations.</p>
+          </article>
+          <article class="event-card">
+            <h3>Haldi</h3>
+            <div class="event-date">26 January 2027</div>
+            <div class="event-theme">Dress theme · Lavender</div>
+            <p>A joyful celebration filled with blessings and vibrant traditions.</p>
+          </article>
+          <article class="event-card">
+            <h3>The Wedding</h3>
+            <div class="event-date">27 January 2027</div>
+            <div class="event-theme">The auspicious day</div>
+            <p>Join us as we tie the knot and begin our journey together.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="photo-band">
+      <div class="photo"><img src="assets/couple-celebration.jpg" alt="Subham and Pooja celebrating together" loading="lazy"></div>
+      <div class="photo"><img src="assets/couple-portrait-3.jpg" alt="A tender moment of the couple" loading="lazy"></div>
+    </div>
+
+    <section class="section">
+      <div class="section-inner" style="text-align:center">
+        <h2 class="section-title">The Venues</h2>
+        <div class="section-sub">We look forward to celebrating with you</div>
+        <h3 class="serif" style="font-size:22px;color:var(--wine);font-weight:500;margin-bottom:6px">Mehendi, Sangeet &amp; Haldi</h3>
+        <p class="venue"><strong>Chandravati Niwas</strong></p>
+        <a class="map-link" href="https://maps.app.goo.gl/GiBwdUuznKvjUX4d9?g_st=aw" target="_blank" rel="noopener">⌖ &nbsp; View on Google Maps</a>
+        <div class="ornament" style="margin:42px auto">✦ ❧ ✦</div>
+        <h3 class="serif" style="font-size:22px;color:var(--wine);font-weight:500;margin-bottom:6px">Wedding Ceremony</h3>
+        <p class="venue"><strong>Bandana AC Banquet Hall</strong><br>Kolkata</p>
+        <a class="map-link" href="https://maps.app.goo.gl/zvG3zSP8HhBGXhXV7" target="_blank" rel="noopener">⌖ &nbsp; View on Google Maps</a>
+      </div>
+    </section>
+
+    <section class="section countdown-section">
+      <div class="section-inner">
+        <h2 class="section-title">Counting the Moments</h2>
+        <div class="section-sub">Until Subham &amp; Pooja's wedding day</div>
+        <div class="countdown" id="countdown" aria-live="polite">
+          <div class="timebox"><strong id="days">00</strong><span>Days</span></div>
+          <div class="timebox"><strong id="hours">00</strong><span>Hours</span></div>
+          <div class="timebox"><strong id="minutes">00</strong><span>Minutes</span></div>
+          <div class="timebox"><strong id="seconds">00</strong><span>Seconds</span></div>
+        </div>
+        <p class="count-note" id="countNote">27 January 2027 · Kolkata</p>
+      </div>
+    </section>
+
+    <section class="section closing">
+      <div class="section-inner">
+        <div class="ornament">✦ ❧ ✦</div>
+        <h2 class="script">Your presence is our present</h2>
+        <p>Come bless us, celebrate with us, and make our moments unforgettable.</p>
+        <p class="serif" style="font-size:13px;letter-spacing:2px;color:var(--gold)">WITH LOVE · SUBHAM &amp; POOJA</p>
+      </div>
+    </section>
+
+    <footer>
+      <img class="brand-logo" src="assets/house-of-tales-logo.png" alt="The House of Tales logo">
+      <div class="footer-label">For invitations &amp; celebrations</div>
+      <div class="contact-row">
+        <a href="tel:+918013688074">☎ &nbsp;8013688074</a>
+        <a href="mailto:clickopediaproductions@gmail.com">✉ &nbsp;clickopediaproductions@gmail.com</a>
+        <a class="whatsapp" href="https://wa.me/918013688074" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.8 11.8 0 0 0 12.12 0C5.57 0 .23 5.34.23 11.9c0 2.1.55 4.16 1.6 5.97L.13 24l6.28-1.65a11.9 11.9 0 0 0 5.7 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.49-8.42ZM12.12 21.8a9.9 9.9 0 0 1-5.05-1.38l-.36-.21-3.73.98 1-3.64-.24-.38a9.85 9.85 0 0 1-1.52-5.27c0-5.46 4.44-9.9 9.9-9.9 2.65 0 5.14 1.03 7.01 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.45 9.9-9.91 9.9Zm5.43-7.42c-.3-.15-1.77-.87-2.05-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.18.2-.35.22-.65.07-.3-.15-1.26-.47-2.4-1.5-.89-.79-1.5-1.77-1.68-2.07-.18-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.89 1.22 3.09c.15.2 2.1 3.2 5.08 4.49.71.31 1.27.5 1.7.64.72.23 1.37.2 1.88.12.58-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.18-1.42-.08-.13-.28-.2-.58-.35Z"/></svg>
+          WHATSAPP
+        </a>
+      </div>
+      <div class="credit">AN INVITATION CREATED WITH CARE BY<strong>THE HOUSE OF TALES</strong></div>
+    </footer>
+  </main>
+
+  <audio id="weddingMusic" src="assets/wedding-instrumental.wav" loop preload="none"></audio>
+  <button class="music-control" id="musicToggle" type="button"><span class="dot"></span><span id="musicText">Music: On</span></button>
+
+  <script>
+    const opening=document.getElementById('opening');
+    const site=document.getElementById('site');
+    const audio=document.getElementById('weddingMusic');
+    const musicToggle=document.getElementById('musicToggle');
+    const musicText=document.getElementById('musicText');
+    let musicOn=true;
+
+    document.getElementById('openInvite').addEventListener('click', async ()=>{
+      opening.classList.add('gone');
+      site.classList.add('visible');
+      document.body.classList.remove('locked');
+      musicToggle.classList.add('show');
+      try { await audio.play(); musicOn=true; musicText.textContent='Music: On'; }
+      catch(e) { musicOn=false; musicText.textContent='Play Music'; }
+      setTimeout(()=>opening.remove(),1000);
+    });
+
+    musicToggle.addEventListener('click', async ()=>{
+      if(musicOn){audio.pause();musicOn=false;musicText.textContent='Music: Off';}
+      else{try{await audio.play();musicOn=true;musicText.textContent='Music: On';}catch(e){musicText.textContent='Tap to Play';}}
+    });
+
+    // Wedding day countdown: 27 January 2027, 00:00 India Standard Time.
+    const target=new Date('2027-01-27T00:00:00+05:30').getTime();
+    const pad=n=>String(n).padStart(2,'0');
+    function updateCountdown(){
+      let diff=target-Date.now();
+      if(diff<=0){document.getElementById('countNote').textContent='The wedding day is here!';diff=0;}
+      const d=Math.floor(diff/86400000);
+      const h=Math.floor((diff%86400000)/3600000);
+      const m=Math.floor((diff%3600000)/60000);
+      const s=Math.floor((diff%60000)/1000);
+      document.getElementById('days').textContent=pad(d);
+      document.getElementById('hours').textContent=pad(h);
+      document.getElementById('minutes').textContent=pad(m);
+      document.getElementById('seconds').textContent=pad(s);
+    }
+    updateCountdown();setInterval(updateCountdown,1000);
+  </script>
+</body>
+</html>
